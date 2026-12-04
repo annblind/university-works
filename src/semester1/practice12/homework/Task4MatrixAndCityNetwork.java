@@ -260,7 +260,6 @@ public class Task4MatrixAndCityNetwork {
     public static void main(String[] args) {
         ArrayList<String> cities = new ArrayList<>(Arrays.asList(
                 "Київ", "Львів", "Одеса", "Дніпро"));
-
         int[][] distances = {
                 {0, 540, 480, 450},
                 {540, 0, 790, 0},
